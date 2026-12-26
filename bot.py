@@ -13,7 +13,7 @@ Bot = Client(
 
 
 START_TEXT = """
-Hello {}, I am Telegram [Calculator-Bot](https://albinpraveen.ml).
+Hello {}, I am Telegram [Calculator-Bot](https://albinpraveen.com).
 
 ▷ Send me /calculator and See my Magic.
 
